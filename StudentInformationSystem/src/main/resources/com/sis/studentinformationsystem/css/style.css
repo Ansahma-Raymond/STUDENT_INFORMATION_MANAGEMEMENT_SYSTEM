@@ -1,0 +1,247 @@
+/* ========================
+   Global Styles
+   ======================== */
+.root {
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+/* ========================
+   Login Screen
+   ======================== */
+.login-pane {
+    -fx-background-color: #2c3e50;
+    -fx-background-image: url('/com/sis/studentinformationsystem/bj.png');
+    -fx-background-size: contain;
+    -fx-background-position: center;
+    -fx-background-repeat: no-repeat;
+}
+
+.login-grid {
+    -fx-background-color: rgba(0, 0, 0, 0.5);
+    -fx-background-radius: 20px;
+    -fx-padding: 40px 50px;
+    -fx-alignment: center;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.7), 20, 0.5, 0, 0);
+}
+
+.login-grid .label {
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.login-grid .text-field,
+.login-grid .password-field {
+    -fx-background-color: white;
+    -fx-background-radius: 5px;
+    -fx-padding: 8px 10px;
+    -fx-font-size: 14px;
+    -fx-prompt-text-fill: #888;
+}
+
+.login-button {
+    -fx-background-color: #ff6b4a;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 25px;
+    -fx-padding: 8px 20px;
+    -fx-cursor: hand;
+    -fx-font-size: 14px;
+}
+
+.login-button:hover {
+    -fx-background-color: #ff4f2a;
+    -fx-scale-x: 1.02;
+    -fx-scale-y: 1.02;
+}
+
+/* ========================
+   Dashboard
+   ======================== */
+.dashboard-root {
+    -fx-background-color: #2c3e50;
+    -fx-background-image: url('/com/sis/studentinformationsystem/bj.png');
+    -fx-background-size: contain;
+    -fx-background-position: center;
+    -fx-background-repeat: no-repeat;
+}
+
+/* Sidebar – fully transparent, narrow */
+.sidebar {
+    -fx-background-color: transparent !important;
+    -fx-padding: 20px 5px;
+    -fx-spacing: 12px;
+    -fx-pref-width: 150px;
+    -fx-min-width: 150px;
+    -fx-max-width: 150px;
+    -fx-effect: null;
+}
+
+.sidebar-button {
+    -fx-background-color: transparent !important;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-padding: 10px 5px;
+    -fx-alignment: CENTER_LEFT;
+    -fx-cursor: hand;
+    -fx-background-radius: 5px;
+}
+
+.sidebar-button:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.2) !important;
+    -fx-text-fill: #ff6b4a;
+}
+
+/* Welcome label */
+.welcome-label {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-padding: 20px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.5), 3, 0, 1, 1);
+}
+
+/* ===== KEY FIX: Force all direct children of dashboard-root (except sidebar) to have white background ===== */
+.dashboard-root > *:not(.sidebar) {
+    -fx-background-color: white !important;
+    -fx-background-radius: 10px;
+    -fx-padding: 20px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5, 0, 0, 0);
+}
+
+/* Also ensure any scroll panes or containers inside those children are white */
+.dashboard-root > *:not(.sidebar) .scroll-pane,
+.dashboard-root > *:not(.sidebar) .grid-pane,
+.dashboard-root > *:not(.sidebar) .vbox,
+.dashboard-root > *:not(.sidebar) .hbox {
+    -fx-background-color: white !important;
+}
+
+/* TableView styling (remains white) */
+.table-view {
+    -fx-background-color: white;
+    -fx-background-radius: 10px;
+    -fx-border-color: #e0e0e0;
+    -fx-border-radius: 10px;
+    -fx-padding: 0;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #2c3e50;
+    -fx-background-radius: 10px 10px 0 0;
+}
+
+.table-view .column-header,
+.table-view .filler {
+    -fx-background-color: transparent;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #f9f9f9;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #ff6b4a;
+    -fx-text-fill: white;
+}
+
+.table-row-cell:selected .text {
+    -fx-fill: white;
+}
+
+.action-button {
+    -fx-background-color: #ff6b4a;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5px;
+    -fx-padding: 8px 20px;
+    -fx-cursor: hand;
+}
+
+.action-button:hover {
+    -fx-background-color: #ff4f2a;
+}
+
+.combo-box, .date-picker {
+    -fx-background-radius: 5px;
+    -fx-border-color: #ccc;
+    -fx-border-radius: 5px;
+    -fx-padding: 5px;
+}
+
+.combo-box .list-cell {
+    -fx-padding: 5px;
+}
+
+.label-info {
+    -fx-text-fill: #2c3e50;
+    -fx-font-size: 13px;
+}
+
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+}
+
+/* Global control styles */
+.text-field, .password-field, .text-area {
+    -fx-background-color: white;
+    -fx-text-fill: black;
+    -fx-prompt-text-fill: gray;
+    -fx-background-radius: 5px;
+    -fx-border-color: #ccc;
+    -fx-border-radius: 5px;
+    -fx-padding: 5px;
+}
+
+.label {
+    -fx-text-fill: #2c3e50;
+    -fx-font-size: 13px;
+}
+
+.button {
+    -fx-background-color: #ff6b4a;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5px;
+    -fx-padding: 8px 15px;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #ff4f2a;
+}
+
+.combo-box {
+    -fx-background-color: white;
+    -fx-background-radius: 5px;
+    -fx-border-color: #ccc;
+    -fx-border-radius: 5px;
+    -fx-padding: 5px;
+}
+
+.combo-box .list-cell {
+    -fx-text-fill: black;
+}
+
+.date-picker {
+    -fx-background-color: white;
+    -fx-background-radius: 5px;
+    -fx-border-color: #ccc;
+    -fx-border-radius: 5px;
+}
+
+.dark-bg .label,
+.dark-bg .text-field,
+.dark-bg .password-field,
+.dark-bg .combo-box {
+    -fx-text-fill: black;
+}
